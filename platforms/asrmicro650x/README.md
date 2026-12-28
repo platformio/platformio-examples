@@ -1,10 +1,10 @@
 
-# ASR Microelectronics ASR650x: development platform for [PlatformIO](https://platformio.org)
+# ASR Microelectronics ASR650x: development platform for [PlatformIO](https://piolabs.com)
 
 ASR Microelectronics ASR650x series is highly integrated and ultra low power SoC based on the PSoC 4000 series MCU (ARM Cortex M0+ Core) and Semtech SX1262 transceiver.
 
-* [Home](https://platformio.org/platforms/asrmicro650x) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/asrmicro650x.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/search?t=platform&q=asrmicro650x) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 

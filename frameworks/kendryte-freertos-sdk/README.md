@@ -1,10 +1,10 @@
 
-# Kendryte FreeRTOS SDK: framework for [PlatformIO](https://platformio.org)
+# Kendryte FreeRTOS SDK: framework for [PlatformIO](https://piolabs.com)
 
 Kendryte SDK with FreeRTOS support
 
-* [Home](https://platformio.org/frameworks/kendryte-freertos-sdk) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/kendryte-freertos-sdk.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=kendryte-freertos-sdk) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks)
 
 # Examples
 

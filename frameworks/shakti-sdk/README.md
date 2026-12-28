@@ -1,10 +1,10 @@
 
-# Shakti SDK: framework for [PlatformIO](https://platformio.org)
+# Shakti SDK: framework for [PlatformIO](https://piolabs.com)
 
 A software development kit for developing applications on Shakti class of processors
 
-* [Home](https://platformio.org/frameworks/shakti-sdk) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/shakti-sdk.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=shakti-sdk) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/shakti-sdk)
 
 # Examples
 

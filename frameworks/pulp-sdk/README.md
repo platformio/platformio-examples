@@ -1,10 +1,10 @@
 
-# PULP SDK: framework for [PlatformIO](https://platformio.org)
+# PULP SDK: framework for [PlatformIO](https://piolabs.com)
 
 Software Development Kit for Parallel Ultra Low Power platform
 
-* [Home](https://platformio.org/frameworks/pulp-sdk) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/pulp-sdk.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=pulp-sdk) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/pulp-sdk)
 
 # Examples
 

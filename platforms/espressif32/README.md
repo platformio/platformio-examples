@@ -1,10 +1,10 @@
 
-# Espressif 32: development platform for [PlatformIO](https://platformio.org)
+# Espressif 32: development platform for [PlatformIO](https://piolabs.com)
 
 ESP32 is a series of low-cost, low-power system on a chip microcontrollers with integrated Wi-Fi and Bluetooth. ESP32 integrates an antenna switch, RF balun, power amplifier, low-noise receive amplifier, filters, and power management modules.
 
-* [Home](https://platformio.org/platforms/espressif32) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/espressif32.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/platforms/platformio/espressif32) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms/espressif32) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 

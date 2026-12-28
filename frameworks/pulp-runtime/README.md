@@ -1,10 +1,10 @@
 
-# PULP Runtime Environment: framework for [PlatformIO](https://platformio.org)
+# PULP Runtime Environment: framework for [PlatformIO](https://piolabs.com)
 
 Runtime Environment for Parallel Ultra Low Power platform
 
-* [Home](https://platformio.org/frameworks/pulp-runtime) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/pulp-runtime.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=pulp-runtime) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/pulp-runtime)
 
 # Examples
 

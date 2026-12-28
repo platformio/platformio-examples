@@ -1,10 +1,10 @@
 
-# Freedom E SDK: framework for [PlatformIO](https://platformio.org)
+# Freedom E SDK: framework for [PlatformIO](https://piolabs.com)
 
 Open Source Software for Developing on the SiFive Freedom E Platform
 
-* [Home](https://platformio.org/frameworks/freedom-e-sdk) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/freedom-e-sdk.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=freedom-e-sdk) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/freedom-e-sdk)
 
 # Examples
 

@@ -1,10 +1,10 @@
 
-# Renesas RA: development platform for [PlatformIO](https://platformio.org)
+# Renesas RA: development platform for [PlatformIO](https://piolabs.com)
 
 Renesas Advanced (RA) 32-bit microcontrollers with the Arm Cortex-M33, -M23 and -M4 processor cores deliver key advantages compared to competitive Arm Cortex-M MCUs by providing stronger embedded security, superior CoreMark performance and ultra-low power operation.
 
-* [Home](https://platformio.org/platforms/renesas-ra) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/renesas-ra.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/platforms/platformio/renesas-ra) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms/renesas-ra) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 

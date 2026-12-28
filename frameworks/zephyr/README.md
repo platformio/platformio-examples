@@ -1,10 +1,10 @@
 
-# Zephyr: framework for [PlatformIO](https://platformio.org)
+# Zephyr: framework for [PlatformIO](https://piolabs.com)
 
 Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures
 
-* [Home](https://platformio.org/frameworks/zephyr) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/zephyr.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=zephyr) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/zephyr)
 
 # Examples
 

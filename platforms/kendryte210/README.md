@@ -1,10 +1,10 @@
 
-# Kendryte K210: development platform for [PlatformIO](https://platformio.org)
+# Kendryte K210: development platform for [PlatformIO](https://piolabs.com)
 
 Kendryte K210 is an AI capable RISCV64 dual core SoC.
 
-* [Home](https://platformio.org/platforms/kendryte210) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/kendryte210.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/platforms/sipeed/kendryte210) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 

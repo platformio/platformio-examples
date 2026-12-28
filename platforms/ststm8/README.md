@@ -1,10 +1,10 @@
 
-# ST STM8: development platform for [PlatformIO](https://platformio.org)
+# ST STM8: development platform for [PlatformIO](https://piolabs.com)
 
 The STM8 is an 8-bit microcontroller family by STMicroelectronics an extended variant of the ST7 microcontroller architecture. STM8 microcontrollers are particularly low cost for a full-featured 8-bit microcontroller.
 
-* [Home](https://platformio.org/platforms/ststm8) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/ststm8.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/platforms/platformio/ststm8) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms/ststm8) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 

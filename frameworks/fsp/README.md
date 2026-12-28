@@ -1,10 +1,10 @@
 
-# Renesas Flexible Software Package: framework for [PlatformIO](https://platformio.org)
+# Renesas Flexible Software Package: framework for [PlatformIO](https://piolabs.com)
 
 The Renesas Flexible Software Package (FSP) is an enhanced software package designed to provide easy-to-use, scalable, high-quality software for embedded system designs using Renesas RA family of Arm Microcontrollers.
 
-* [Home](https://platformio.org/frameworks/fsp) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/fsp.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=fsp) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/fsp)
 
 # Examples
 

@@ -1,10 +1,10 @@
 
-# PULP OS: framework for [PlatformIO](https://platformio.org)
+# PULP OS: framework for [PlatformIO](https://piolabs.com)
 
 SDK for Greenwaves Technologies' GAP8 IoT Application Processor
 
-* [Home](https://platformio.org/frameworks/pulp-os) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/pulp-os.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=pulp-os) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/pulp-os)
 
 # Examples
 

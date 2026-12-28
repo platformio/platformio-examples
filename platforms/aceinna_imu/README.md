@@ -1,10 +1,10 @@
 
-# Aceinna IMU: development platform for [PlatformIO](https://platformio.org)
+# Aceinna IMU: development platform for [PlatformIO](https://piolabs.com)
 
 Open-source, embedded development platform for Aceinna IMU hardware. Run custom algorithms and navigation code on Aceinna IMU/INS hardware.
 
-* [Home](https://platformio.org/platforms/aceinna_imu) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/aceinna_imu.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/platforms/aceinna/aceinna_imu) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 

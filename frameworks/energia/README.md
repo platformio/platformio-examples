@@ -1,10 +1,10 @@
 
-# Energia: framework for [PlatformIO](https://platformio.org)
+# Energia: framework for [PlatformIO](https://piolabs.com)
 
 Energia Wiring-based Framework for Texas Instruments MSP430 microcontrollers
 
-* [Home](https://platformio.org/frameworks/energia) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/energia.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=energia) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/energia)
 
 # Examples
 

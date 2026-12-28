@@ -1,10 +1,10 @@
 
-# WIZNet W7500: development platform for [PlatformIO](https://platformio.org)
+# WIZNet W7500: development platform for [PlatformIO](https://piolabs.com)
 
 The IOP (Internet Offload Processor) W7500 is the one-chip solution which integrates an ARM Cortex-M0, 128KB Flash and hardwired TCP/IP core for various embedded application platform especially requiring Internet of things
 
-* [Home](https://platformio.org/platforms/wiznet7500) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/wiznet7500.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/search?t=platform&q=wiznet7500) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 

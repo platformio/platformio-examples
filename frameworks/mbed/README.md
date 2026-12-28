@@ -1,10 +1,10 @@
 
-# Mbed: framework for [PlatformIO](https://platformio.org)
+# Mbed: framework for [PlatformIO](https://piolabs.com)
 
 Arm Mbed OS is a platform operating system designed for the internet of things
 
-* [Home](https://platformio.org/frameworks/mbed) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/mbed.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=mbed) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/mbed)
 
 # Examples
 

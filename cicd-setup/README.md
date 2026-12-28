@@ -7,8 +7,8 @@ Project that contains: platformio setup, arduino framework, unit test, integrati
 
  * [Arduino Uno Board](https://store.arduino.cc/usa/arduino-uno-rev3)
  * [Visual Studio Code IDE](https://code.visualstudio.com/download)
- * [PlatformIO IDE Extension](https://platformio.org/platformio-ide)
- * [PlatformIO Core (CLI)](https://docs.platformio.org/en/latest/core/installation.html#installation-methods)
+ * [PlatformIO IDE Extension](https://docs.piolabs.com/ide/install)
+ * [PlatformIO Core (CLI)](https://docs.piolabs.com/core/install#choose-an-installation-method)
 
 ## Platformio Agent setup (command line)
 

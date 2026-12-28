@@ -1,10 +1,10 @@
 
-# CMSIS: framework for [PlatformIO](https://platformio.org)
+# CMSIS: framework for [PlatformIO](https://piolabs.com)
 
 Vendor-independent hardware abstraction layer for the Cortex-M processor series
 
-* [Home](https://platformio.org/frameworks/cmsis) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/cmsis.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=cmsis) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/cmsis)
 
 # Examples
 

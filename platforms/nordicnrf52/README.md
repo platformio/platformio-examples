@@ -1,10 +1,10 @@
 
-# Nordic nRF52: development platform for [PlatformIO](https://platformio.org)
+# Nordic nRF52: development platform for [PlatformIO](https://piolabs.com)
 
 The nRF52 Series are built for speed to carry out increasingly complex tasks in the shortest possible time and return to sleep, conserving precious battery power. They have a Cortex-M4F processor which makes them quite capable Bluetooth Smart SoCs.
 
-* [Home](https://platformio.org/platforms/nordicnrf52) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/nordicnrf52.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/platforms/platformio/nordicnrf52) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms/nordicnrf52) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 

@@ -1,10 +1,10 @@
 
-# Infineon XMC: development platform for [PlatformIO](https://platformio.org)
+# Infineon XMC: development platform for [PlatformIO](https://piolabs.com)
 
 Infineon has designed the XMC microcontrollers for real-time critical applications with an industry-standard core. The XMC microcontrollers can be integrated with the Arduino platform
 
-* [Home](https://platformio.org/platforms/infineonxmc) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/infineonxmc.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/platforms/infineon/infineonxmc) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 

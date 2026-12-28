@@ -1,10 +1,10 @@
 
-# FreeRTOS: framework for [PlatformIO](https://platformio.org)
+# FreeRTOS: framework for [PlatformIO](https://piolabs.com)
 
 FreeRTOS is a real-time operating system kernel for embedded devices that has been ported to 40 microcontroller platforms.
 
-* [Home](https://platformio.org/frameworks/freertos) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/freertos.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=freertos) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/freertos)
 
 # Examples
 
