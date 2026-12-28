@@ -1,10 +1,10 @@
 
-# Arduino: framework for [PlatformIO](https://platformio.org)
+# Arduino: framework for [PlatformIO](https://piolabs.com)
 
 Arduino Wiring-based Framework allows writing cross-platform software to control devices attached to a wide range of Arduino boards to create all kinds of creative coding, interactive objects, spaces or physical experiences.
 
-* [Home](https://platformio.org/frameworks/arduino) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/arduino.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=arduino) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/arduino)
 
 # Examples
 

@@ -1,10 +1,10 @@
 
-# Atmel AVR: development platform for [PlatformIO](https://platformio.org)
+# Atmel AVR: development platform for [PlatformIO](https://piolabs.com)
 
 Atmel AVR 8-bit MCUs deliver a unique combination of performance, power efficiency and design flexibility. Optimized to speed time to market-and easily adapt to new ones-they are based on the industry's most code-efficient architecture for C and assembly programming
 
-* [Home](https://platformio.org/platforms/atmelavr) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/atmelavr.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/platforms/platformio/atmelavr) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms/atmelavr) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 

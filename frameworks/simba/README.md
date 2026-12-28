@@ -1,10 +1,10 @@
 
-# Simba: framework for [PlatformIO](https://platformio.org)
+# Simba: framework for [PlatformIO](https://piolabs.com)
 
 Simba is an RTOS and build framework with aims to make embedded programming easy and portable
 
-* [Home](https://platformio.org/frameworks/simba) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/simba.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=simba) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks)
 
 # Examples
 

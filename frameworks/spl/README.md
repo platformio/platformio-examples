@@ -1,10 +1,10 @@
 
-# Standard Peripheral Library: framework for [PlatformIO](https://platformio.org)
+# Standard Peripheral Library: framework for [PlatformIO](https://piolabs.com)
 
 Standard Peripheral Library for ST STM32 microcontrollers
 
-* [Home](https://platformio.org/frameworks/spl) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/spl.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=spl) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/spl)
 
 # Examples
 

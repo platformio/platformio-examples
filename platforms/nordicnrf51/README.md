@@ -1,10 +1,10 @@
 
-# Nordic nRF51: development platform for [PlatformIO](https://platformio.org)
+# Nordic nRF51: development platform for [PlatformIO](https://piolabs.com)
 
 The Nordic nRF51 Series is a family of highly flexible, multi-protocol, system-on-chip (SoC) devices for ultra-low power wireless applications. nRF51 Series devices support a range of protocol stacks including Bluetooth Smart (previously called Bluetooth low energy), ANT and proprietary 2.4GHz protocols such as Gazell.
 
-* [Home](https://platformio.org/platforms/nordicnrf51) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/nordicnrf51.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/platforms/platformio/nordicnrf51) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms/nordicnrf51) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 

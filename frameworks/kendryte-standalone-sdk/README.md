@@ -1,10 +1,10 @@
 
-# Kendryte Standalone SDK: framework for [PlatformIO](https://platformio.org)
+# Kendryte Standalone SDK: framework for [PlatformIO](https://piolabs.com)
 
 Kendryte Standalone SDK without OS support
 
-* [Home](https://platformio.org/frameworks/kendryte-standalone-sdk) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/kendryte-standalone-sdk.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=kendryte-standalone-sdk) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks)
 
 # Examples
 

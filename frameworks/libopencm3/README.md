@@ -1,10 +1,10 @@
 
-# LibOpenCM3: framework for [PlatformIO](https://platformio.org)
+# LibOpenCM3: framework for [PlatformIO](https://piolabs.com)
 
 The libopencm3 project aims to create an open-source firmware library for various ARM Cortex-M microcontrollers.
 
-* [Home](https://platformio.org/frameworks/libopencm3) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/libopencm3.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=libopencm3) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/libopencm3)
 
 # Examples
 

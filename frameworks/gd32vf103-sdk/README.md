@@ -1,10 +1,10 @@
 
-# GigaDevice GD32V SDK: framework for [PlatformIO](https://platformio.org)
+# GigaDevice GD32V SDK: framework for [PlatformIO](https://piolabs.com)
 
 GigaDevice GD32VF103 Firmware Library (SDK) is a firmware function package, including programs, data structures and macro definitions, all the performance features of peripherals of GD32VF103 devices are involved in the package
 
-* [Home](https://platformio.org/frameworks/gd32vf103-sdk) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/gd32vf103-sdk.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=gd32vf103-sdk) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks)
 
 # Examples
 

@@ -1,10 +1,10 @@
 
-# Espressif IoT Development Framework: framework for [PlatformIO](https://platformio.org)
+# Espressif IoT Development Framework: framework for [PlatformIO](https://piolabs.com)
 
 Espressif IoT Development Framework. Official development framework for ESP32 chip
 
-* [Home](https://platformio.org/frameworks/espidf) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/frameworks/espidf.html)
+* [Home](https://registry.piolabs.com/search?t=tool&q=espidf) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/frameworks/espidf)
 
 # Examples
 

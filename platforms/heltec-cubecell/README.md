@@ -1,10 +1,10 @@
 
-# Heltec CubeCell: development platform for [PlatformIO](https://platformio.org)
+# Heltec CubeCell: development platform for [PlatformIO](https://piolabs.com)
 
 Heltec CubeCell is an easy-to-use LoRa Node series brand based on a highly integrated and ultra low power SoC and the LoRa SX1262 transceiver.
 
-* [Home](https://platformio.org/platforms/heltec-cubecell) (home page in PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/heltec-cubecell.html) (advanced usage, packages, boards, frameworks, etc.)
+* [Home](https://registry.piolabs.com/platforms/heltecautomation/heltec-cubecell) (home page in PlatformIO Registry)
+* [Documentation](https://docs.piolabs.com/hardware/platforms) (advanced usage, packages, boards, frameworks, etc.)
 
 # Examples
 
